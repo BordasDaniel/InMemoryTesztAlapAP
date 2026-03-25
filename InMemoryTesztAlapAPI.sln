@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.5.11612.153 insiders
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InMemoryTesztAlapAPI", "InMemoryTesztAlapAPI\InMemoryTesztAlapAPI.csproj", "{4F27B49E-1B85-4A56-82BF-93BA90C6E5BE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InMemoryTesztAlapAPI.Tests", "InMemoryTesztAlapAPI.Tests\InMemoryTesztAlapAPI.Tests.csproj", "{9042557B-EFB1-428C-A2D0-8B6F0577526F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4F27B49E-1B85-4A56-82BF-93BA90C6E5BE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4F27B49E-1B85-4A56-82BF-93BA90C6E5BE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4F27B49E-1B85-4A56-82BF-93BA90C6E5BE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4F27B49E-1B85-4A56-82BF-93BA90C6E5BE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9042557B-EFB1-428C-A2D0-8B6F0577526F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9042557B-EFB1-428C-A2D0-8B6F0577526F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9042557B-EFB1-428C-A2D0-8B6F0577526F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9042557B-EFB1-428C-A2D0-8B6F0577526F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6152E3DF-B732-4CC4-A6D5-142BD3FBD067}
+	EndGlobalSection
+EndGlobal
